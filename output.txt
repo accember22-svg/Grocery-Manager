@@ -1,0 +1,53 @@
+1)
+let a = ["red", "green", "blue"];
+console.log(a.length);
+
+When you run that code, the console will give you 3
+2)
+let a = ["red", "green", "blue"];
+console.log(a[0]);
+When you run that code, the console will give you red
+
+3)
+let a = ["red", "green", "blue"];
+console.log(a[a.length - 1]);
+When you run that code, the console will give you blue
+4)
+let a = ["red", "green", "blue"];
+a.push("yellow");
+console.log(a.join(", "));
+When you run the code the console will give you red, green, blue, yellow.
+
+5)
+let a = ["red", "green", "blue"];
+let x = a.pop();
+console.log(x);
+console.log(a.join(", "));
+When you run the code the console will make blue firsr
+
+6)
+let a = ["red", "green", "blue"];
+a.unshift("black");
+console.log(a.join(", "));
+WHen you run black will be added in the start 
+
+7)
+let a = ["red", "green", "blue"];
+let x = a.shift();
+console.log(x);
+console.log(a.join(", "));
+When you run the code red will be first
+8)
+let a = ["red", "green", "blue"];
+console.log(a.includes("green"));
+WHen you run the code, you'll get true
+9)
+let a = ["red", "green", "blue"];
+console.log(a.indexOf("purple"));
+when you run the code you'll get -1
+10)
+let a = ["red", "green", "blue"];
+let part = a.slice(0, 2);
+console.log(part.join(", "));
+console.log(a.join(", "));
+WHen you run the code, it'll start with only the first two words
